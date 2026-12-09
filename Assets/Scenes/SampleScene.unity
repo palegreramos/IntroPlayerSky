@@ -93,8 +93,8 @@ LightmapSettings:
     m_ExportTrainingData: 0
     m_TrainingDataDestination: TrainingData
     m_LightProbeSampleCountMultiplier: 4
-  m_LightingDataAsset: {fileID: 20201, guid: 0000000000000000f000000000000000, type: 0}
-  m_LightingSettings: {fileID: 0}
+  m_LightingDataAsset: {fileID: 112000000, guid: 0c50cbcaae65ad94ab7eef3cfb644d7e, type: 2}
+  m_LightingSettings: {fileID: 4890085278179872738, guid: f976c4398a5079644a56db72c9b2600a, type: 2}
 --- !u!196 &4
 NavMeshSettings:
   serializedVersion: 2
@@ -888,6 +888,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 61123047400146937, guid: 476b7e4d7aa63024383fb744c7f55e55, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1064320809272101070, guid: 476b7e4d7aa63024383fb744c7f55e55, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1750754335916614296, guid: 476b7e4d7aa63024383fb744c7f55e55, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 2218913097714891921, guid: 476b7e4d7aa63024383fb744c7f55e55, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 5102400376462274373, guid: 476b7e4d7aa63024383fb744c7f55e55, type: 3}
       propertyPath: m_LocalPosition.x
       value: 60.06
@@ -928,9 +944,25 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5528537843974072636, guid: 476b7e4d7aa63024383fb744c7f55e55, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 5585746355792000511, guid: 476b7e4d7aa63024383fb744c7f55e55, type: 3}
       propertyPath: m_Name
       value: metal_tool_chest_2k
+      objectReference: {fileID: 0}
+    - target: {fileID: 5585746355792000511, guid: 476b7e4d7aa63024383fb744c7f55e55, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 6327221709280372891, guid: 476b7e4d7aa63024383fb744c7f55e55, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8461962848994468050, guid: 476b7e4d7aa63024383fb744c7f55e55, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1005,6 +1037,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: utility_box_01_2k
       objectReference: {fileID: 0}
+    - target: {fileID: 9094334336903280412, guid: 9295afb56af0e18429ef08885858f3d5, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1061,6 +1097,26 @@ PrefabInstance:
     - target: {fileID: 603053280543859914, guid: 167dece28dd7f2e4ea88ba0e025fd974, type: 3}
       propertyPath: m_Name
       value: ladder_sectioned_01_2k
+      objectReference: {fileID: 0}
+    - target: {fileID: 603053280543859914, guid: 167dece28dd7f2e4ea88ba0e025fd974, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 645100095520726789, guid: 167dece28dd7f2e4ea88ba0e025fd974, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 1713770577826844500, guid: 167dece28dd7f2e4ea88ba0e025fd974, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 2678981356979844296, guid: 167dece28dd7f2e4ea88ba0e025fd974, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 7745486111484191487, guid: 167dece28dd7f2e4ea88ba0e025fd974, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
